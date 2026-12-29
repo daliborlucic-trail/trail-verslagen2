@@ -81,6 +81,20 @@
   .lightbox img{max-height:90vh; max-width:90vw; border-radius:8px;}
 
   footer{text-align:center; padding:30px 20px 50px; color:var(--text-dim); font-size:13px;}
+
+  .tracker{margin-top:70px;}
+  .tracker-card{background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); padding:8px 22px;}
+  .tracker-table{width:100%; border-collapse:collapse; font-size:15px;}
+  .tracker-table th{font-family:'Bebas Neue', 'Inter', sans-serif; letter-spacing:1px; font-size:17px; color:var(--accent-2); text-align:right; padding:16px 8px 10px; border-bottom:1px solid var(--border); font-weight:400;}
+  .tracker-table th:first-child{text-align:left;}
+  .tracker-table td{padding:13px 8px; border-bottom:1px solid var(--border); text-align:right; font-variant-numeric:tabular-nums;}
+  .tracker-table td:first-child{text-align:left; font-weight:600;}
+  .tracker-table tr:last-child td{border-bottom:none;}
+  .tracker-table tr.current td{color:var(--accent);}
+  .tracker-bar{height:6px; border-radius:3px; background:#232833; margin-top:7px; overflow:hidden;}
+  .tracker-bar i{display:block; height:100%; background:linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius:3px;}
+  .tracker-note{color:var(--text-dim); font-size:13px; margin-top:14px;}
+  .tracker-note a{color:var(--accent-2);}
 </style>
 </head>
 <body>
@@ -108,6 +122,48 @@
     <h3>Nog geen verslagen</h3>
     <p>Ga naar <a href="/admin/" style="color:var(--accent-2);">/admin</a> om je eerste raceverslag toe te voegen.</p>
   </div>
+
+  <section class="tracker">
+    <div class="section-head">
+      <h2>Kilometers per jaar</h2>
+      <p>2022 – 2026</p>
+    </div>
+    <div class="tracker-card">
+      <table class="tracker-table">
+        <thead>
+          <tr><th>Jaar</th><th>Runs</th><th>Kilometers</th></tr>
+        </thead>
+        <tbody>
+          <tr class="current">
+            <td>2026<div class="tracker-bar"><i style="width:100%"></i></div></td>
+            <td>142</td>
+            <td>1.972 km</td>
+          </tr>
+          <tr>
+            <td>2025<div class="tracker-bar"><i style="width:89%"></i></div></td>
+            <td>148</td>
+            <td>1.747 km</td>
+          </tr>
+          <tr>
+            <td>2024<div class="tracker-bar"><i style="width:67%"></i></div></td>
+            <td>91</td>
+            <td>1.329 km</td>
+          </tr>
+          <tr>
+            <td>2023<div class="tracker-bar"><i style="width:89%"></i></div></td>
+            <td>144</td>
+            <td>1.748 km</td>
+          </tr>
+          <tr>
+            <td>2022<div class="tracker-bar"><i style="width:83%"></i></div></td>
+            <td>139</td>
+            <td>1.632 km</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tracker-note">Bijgewerkt op 29 december 2026 · Bron: <a href="https://nl.smashrun.com/dalibor.lucic/overview" target="_blank" rel="noopener">Smashrun</a></p>
+  </section>
 </main>
 
 <footer>Gemaakt om elke race vast te leggen 🏔</footer>
