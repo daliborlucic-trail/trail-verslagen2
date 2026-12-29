@@ -1,5 +1,5 @@
 ---
-title: De eerste Ultra
+title: De eerste 100km+
 race: "The Wall "
 date: 2024-06-15
 location: Newcastle
