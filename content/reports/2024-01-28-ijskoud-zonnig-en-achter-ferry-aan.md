@@ -3,7 +3,7 @@ title: IJskoud, zonnig en achter Ferry aan
 race: Hivernaltrail (Foras)
 date: 2024-01-28T00:00:00.000Z
 location: Landgraaf (Wilhelminaberg)
-stats: 20,2 km - 2u08 (nachtrace 27 jan: 12,4 km - 1u24)
+stats: "20,2 km - 2u08 (nachtrace 27 jan: 12,4 km - 1u24)"
 cover: /images/uploads/hivernaltrail-2024-1.jpg
 gallery:
   - image: /images/uploads/hivernaltrail-2024-2.jpg
